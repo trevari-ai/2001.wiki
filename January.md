@@ -6,7 +6,7 @@ AI가 다시 주목받기 시작한 건 2010년대 중반부터 였습니다. �
 
 아래의 자료를 통해 기대와 실망이 반복된 AI의 역사, 그리고 지금 다시 AI가 주목받게 된 핵심인 '딥러닝'의 개념과 원리를 알아보려 합니다.
 
-읽을거리
+> 읽을거리
 1. AI, Deep Learning, and Machine Learning: A Primer
 
 * https://a16z.com/2016/06/10/ai-deep-learning-machines/
