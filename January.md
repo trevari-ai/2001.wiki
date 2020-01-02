@@ -8,14 +8,25 @@ AI가 다시 주목받기 시작한 건 2010년대 중반부터 였습니다. �
 
 읽을거리
 1. AI, Deep Learning, and Machine Learning: A Primer
-https://a16z.com/2016/06/10/ai-deep-learning-machines/
+
+* https://a16z.com/2016/06/10/ai-deep-learning-machines/
+
 2. An AI Pioneer Explains the Evolution of Neural Networks
-https://www.wired.com/story/ai-pioneer-explains-evolution-neural-networks/
+
+* https://www.wired.com/story/ai-pioneer-explains-evolution-neural-networks/
+
 3. 인공 지능과 머신 러닝, 딥 러닝의 차이점을 알아보자
-https://blogs.nvidia.co.kr/2016/08/03/difference_ai_learning_machinelearning/
+
+* https://blogs.nvidia.co.kr/2016/08/03/difference_ai_learning_machinelearning/
+
 4. The Complete Beginners Guide to Deep Learning
-https://towardsdatascience.com/intro-to-deep-learning-c025efd92535
+
+* https://towardsdatascience.com/intro-to-deep-learning-c025efd92535
+
 5. Why AI Works by Monica Anderson
-https://artificial-understanding.com/why-ai-works-b682a42b1ba3
+
+* https://artificial-understanding.com/why-ai-works-b682a42b1ba3
+
 6. 영상: 헬로 딥러닝, 본 보이지 (2018/09/12) - 헬로 딥러닝
-https://www.youtube.com/watch?v=ny_FVhmlcOY&feature=youtu.be&fbclid=IwAR0m2W35zjzncENeVzNy1t8ahuKPBq22JfFxAcJurupzlpvUz_ifYbReB5E
+
+* https://www.youtube.com/watch?v=ny_FVhmlcOY&feature=youtu.be&fbclid=IwAR0m2W35zjzncENeVzNy1t8ahuKPBq22JfFxAcJurupzlpvUz_ifYbReB5E
